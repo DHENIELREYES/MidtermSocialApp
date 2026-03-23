@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "818888324331",
+    "project_id": "face-look-b21aa",
+    "storage_bucket": "face-look-b21aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:818888324331:android:04809c7b5caf6ee1e63aae",
+        "android_client_info": {
+          "package_name": "com.example.my_social_media_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAw0TCXfs61UvZzKVIM0g2ldRxbxrRrYKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
